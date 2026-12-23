@@ -1,0 +1,6 @@
+package-as: TrinketSwap
+
+ignore:
+  - README.md
+  - .github
+  - tests

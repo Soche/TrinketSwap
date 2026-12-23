@@ -1,0 +1,27 @@
+name: Release
+
+# Push a tag like v1.2.0 to build the addon zip and publish it.
+# GitHub Releases always works. CurseForge and Wago uploads run once their
+# project IDs are in the .toc and their API tokens are repository secrets
+# (see README "Publishing").
+on:
+  push:
+    tags:
+      - "v*"
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: BigWigsMods/packager@v2
+        env:
+          GITHUB_OAUTH: ${{ secrets.GITHUB_TOKEN }}
+          CF_API_KEY: ${{ secrets.CF_API_KEY }}
+          WAGO_API_TOKEN: ${{ secrets.WAGO_API_TOKEN }}

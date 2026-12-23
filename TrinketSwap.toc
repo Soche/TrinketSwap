@@ -1,0 +1,13 @@
+## Interface: 16001
+## Title: Trinket Swap
+## Notes: Equips riding gear while mounted and your Argent Dawn trinket in the Plaguelands, then puts your normal gear back.
+## Author: Soche
+## Version: @project-version@
+## IconTexture: Interface\Icons\INV_Jewelry_Talisman_07
+## AddonCompartmentFunc: TrinketSwap_OnAddonCompartmentClick
+## AddonCompartmentFuncOnEnter: TrinketSwap_OnAddonCompartmentEnter
+## AddonCompartmentFuncOnLeave: TrinketSwap_OnAddonCompartmentLeave
+## SavedVariablesPerCharacter: TrinketSwapDB
+
+TrinketSwap.lua
+UI.lua
